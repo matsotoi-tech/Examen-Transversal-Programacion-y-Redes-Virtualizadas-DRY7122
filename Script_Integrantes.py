@@ -1,8 +1,10 @@
-Integrantes = [
+integrantes = [
     "Matías Soto",
     "Cristobal Reyes",
     "Ignacio Martinez",
     "Felipe Railef"
 ]
 
-print("Integrantes:",Integrantes)
+print("Lista de integrantes del grupo:")
+for integrante in integrantes:
+    print(f"- {integrante}")
